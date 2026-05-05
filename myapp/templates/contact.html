@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+
+    <div class="contact-section">
+
+        <h2>We’re Here To Help You Anytime</h2>
+        <p>Reach out to MediCare Hospital for appointments, department inquiries, emergency guidance, and general support.</p>
+
+        <div class="contact-cards">
+            {% for item in contact_data %}
+                <div class="contact-card">
+                    <h3>{{item.title}}</h3>
+                    <p>{{ item.line1 }}</p>
+                    <p>{{ item.line2 }}</p>
+                    <p>{{ item.line3 }}</p>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+
+{% endblock %}

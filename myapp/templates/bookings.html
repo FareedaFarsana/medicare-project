@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+
+<div class="buking-container">
+    <h2>Book an Appointment</h2>
+    <p>Fill in your details and choose a doctor to request an appointment</p>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <div class="form-group">
+            <label>Patient Name</label>
+            <input type="text" name="patient_name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Phone Number</label>
+            <input type="text" name="phone_number" required>
+        </div>
+
+        <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+            <label>Select Doctor</label>
+            <select name="doctor">
+                <option value="">Choose Doctor</option>
+                {% for doc in docs %}
+                    <option value="{{doc.id}}">{{doc.name}}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Booking Date</label>
+            <input type="date" name="booking_date" required>
+        </div>
+
+        <button class="form-btn" type="submit">Book Appointment</button>
+    </form>
+</div>
+
+
+{% endblock %}

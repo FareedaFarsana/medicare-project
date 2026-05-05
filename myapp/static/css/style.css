@@ -1,0 +1,588 @@
+/* navbar */
+body{
+    background-color:  #f5f7f8;
+}
+.custom-navbar{
+    background: linear-gradient(to right, #1d7f73, #1fb5a9);
+}
+.navbar-brand{
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+.navbar-nav .nav-link{
+    color: white !important;
+    font-weight: 500;
+    margin: 0 15px;
+    transition: 0.3s;
+}
+.navbar-nav .nav-link:hover {
+    color: #d1f5f2 !important;
+}
+.nav-link.active {
+    background: none !important;
+}
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1); /* makes it white */
+}
+
+/* HOME */
+/* Carousel */
+/* Rounded corners + spacing */
+.custom-carousel {
+    margin: 20px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Dark overlay on image */
+.carousel-item img{
+    height: 500px;        
+    object-fit: cover; 
+}
+.carousel-item {
+    position: relative;
+}
+
+.carousel-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.7), rgba(0,0,0,0.2));
+    z-index: 1;
+}
+
+/* Text styling */
+.custom-caption {
+    position: absolute;
+    z-index: 2;
+    bottom: 20%;
+    left: 5%;
+    max-width: 600px;
+}
+
+.custom-caption h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.custom-caption p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* Badge style */
+.badge {
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+/* home card */
+.welcome-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 2rem;
+}
+
+/* Heading */
+.welcome-card h2 {
+    color: #1d7f73;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Text */
+p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* ABOUT SECTION */
+.about-section{
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    background: linear-gradient(to right,white, #d1f5f2);
+    padding: 3rem;
+    margin: 2rem auto;
+    border-radius: 1.5rem;
+    min-height: 60vh;
+    align-items: center;
+    max-width: 1200px;
+}
+.about-badge{
+    background-color: #d1f5f2;
+    font-weight: bold;
+    color: #1d7f73;
+    border-radius: 2rem;
+    padding: 0.4rem 1rem;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+.about-left h2{
+    margin-top: 1rem;
+    font-size: 2.5rem;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #1a1a1a;
+}
+.about-text{
+    margin-top: 1rem;
+    color: #555;
+    font-size: 1rem;
+    max-width: 500px;
+    line-height: 1.6;
+}
+.about-right{
+    background-color: white;
+    border-radius: 1rem;
+    max-width: 350px;
+    padding: 1rem;
+    border-top: 5px solid #2ccabd;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+.about-right h4{
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+    color: #1d7f73
+}
+.about-right ul {
+    padding-left: 1.2rem;
+}
+.about-right li{
+    margin-bottom: 0.8rem;
+    color: #444;
+}
+/* tablet */
+@media (max-width: 992px) {
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem;
+    }
+
+    .about-left h2 {
+        font-size: 2rem;
+    }
+
+    .about-text {
+        max-width: 100%;
+    }
+
+    .about-right {
+        width: 100%;   /* full width */
+        margin-top: 1.5rem;
+    }
+}
+
+/* mobile */
+@media (max-width: 600px) {
+    .about-section {
+        padding: 1.5rem;
+        margin: 1rem;
+    }
+
+    .about-left h2 {
+        font-size: 1.6rem;
+    }
+
+    .about-text {
+        font-size: 0.95rem;
+    }
+
+    .about-badge {
+        font-size: 0.8rem;
+    }
+
+    .about-right {
+        padding: 1rem;
+    }
+
+    .about-right h4 {
+        font-size: 1.1rem;
+    }
+}
+
+/* about cards */
+.about-cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+}
+.card{
+    background-color: #f5f7f7;
+    padding: 2rem;
+    border-radius: 1.2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+.card:hover{
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+.card h3{
+    color: #1d7f73;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+/* about people section */
+.people-section{
+    display: flex;
+    justify-content: space-between;
+    gap: 3rem;
+    background: white;
+    padding: 3rem;
+    border-radius: 2rem;
+    margin: 2rem;
+}
+.people-left{
+    flex: 1;
+}
+.people-left h2{
+    color: #1d7f73;
+    font-size: 2rem;
+    margin-bottom: 5rem;
+}
+.people-left p{
+    margin-bottom: 5rem;
+    max-width: 600px;
+}
+.people-right{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.stat-card{
+    border-top: 5px solid #2ccabd;
+    background-color: #f5f7f7;
+    border-radius: 1.2rem;
+    padding: 2rem;
+    text-align: center;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+.stat-card h3{
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: #222;
+    font-weight: bold;
+}
+@media (max-width: 768px) {
+    .people-section {
+        flex-direction: column;   /* stack vertically */
+        padding: 2rem;
+        gap: 2rem;
+    }
+
+    .people-left h2 {
+        font-size: 1.6rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .people-left p {
+        margin-bottom: 1.5rem;
+    }
+
+    .people-right {
+        flex-direction: row;       /* cards side by side */
+        flex-wrap: wrap;           /* move to next line if needed */
+        justify-content: center;
+    }
+
+    .stat-card {
+        flex: 1 1 45%;             /* 2 cards per row */
+    }
+}
+
+/* DEPARTMENT */
+/* Section */
+.dept-section{
+    padding: 3rem 2rem;
+    background: #eef3f3;
+}
+
+/* Grid */
+.depart-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* Card */
+.dept-card{
+    background: white;
+    padding: 1.8rem;
+    border-radius: 1.2rem;
+    position: relative;
+    transition: 0.3s;
+
+    /* top border effect */
+    border-top: 5px solid #1fb5a9;
+}
+
+/* Hover effect */
+.dept-card:hover{
+    transform: translateY(-5px);
+}
+
+/* Title */
+.dept-card h3{
+    color: #1d7f73;
+    font-size: 1.5rem;
+    margin-bottom: 0.8rem;
+}
+
+/* Description */
+.dept-card p{
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* doctor */
+/* doctor section */
+.doctor-section{
+    padding: 3rem 2rem;
+    background: #eef3f3;
+    text-align: center;
+}
+
+/* grid layout */
+.doctor-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* card */
+.doctor-card{
+    background: #f5f7f7;
+    padding: 1.5rem;
+    border-radius: 1.2rem;
+    border-top: 5px solid #1fb5a9;
+    text-align: left;
+    transition: 0.3s;
+}
+
+/* hover effect */
+.doctor-card:hover{
+    transform: translateY(-5px);
+}
+
+/* image */
+.doctor-card img{
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* name */
+.doctor-card h3{
+    color: #1d7f73;
+    margin-bottom: 10px;
+}
+
+/* text */
+.doctor-card p{
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+/* bold labels */
+.doctor-card strong{
+    color: #000;
+}
+
+/* BOOKING */
+/* main container */
+.buking-container {
+    max-width: 700px;
+    margin: 3rem auto;
+    background: #f5f7f7;
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* heading */
+.buking-container h2 {
+    color: #1d7f73;
+    margin-bottom: 0.5rem;
+    font-size: 1.8rem;
+}
+
+.buking-container p {
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+/* form spacing */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+/* labels */
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+/* inputs + select */
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 0.9rem;
+    border-radius: 0.8rem;
+    border: 1px solid #e0e0e0;
+    background: #f9fbfb;
+    font-size: 0.95rem;
+    outline: none;
+    transition: 0.2s;
+}
+
+/* focus effect */
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2ccabd;
+    background: white;
+}
+
+/* date input icon alignment fix */
+input[type="date"] {
+    cursor: pointer;
+}
+
+/* button */
+.form-btn{
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 50px; /* pill shape */
+    background: linear-gradient(to right, #1d7f73, #2ccabd);
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* button hover */
+.form-btn:hover {
+    opacity: 0.9;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    text-align: center;
+    padding: 3rem;
+    background: #f5f7f7;
+}
+
+.contact-section h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.contact-section p {
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.contact-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    border-top: 5px solid #2ccabd;
+    text-align: left;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    transition: 0.2s;
+}
+
+.contact-card h3 {
+    color: #1d7f73;
+    margin-bottom: 1rem;
+}
+
+.contact-card p {
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+@media (max-width: 768px) {
+    .contact-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .contact-card {
+        text-align: center;
+    }
+}
+
+/* footer */
+.footer {
+    background-color: #0b1b33;
+    color: #cfd8e3;
+    padding: 50px 20px 20px;
+}
+
+.footer h4,
+.footer h5 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #cfd8e3;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer hr {
+    border-color: rgba(255,255,255,0.1);
+    margin: 30px 0;
+}
+
+.footer .text-center p {
+    margin: 0;
+    font-size: 14px;
+}
+

@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<div class="doctor-section">
+    <h2>Our Doctors</h2>
+    <p>Meet our specialists across departments and explore their areas of expertise.</p>
+
+    <div class="doctor-grid">
+        {% for d in docs %}
+            <div class="doctor-card">
+                <img src="{{ d.image.url }}" alt="doctor">
+
+                <h3>{{d.name}}</h3>
+
+                <p><strong>Specialization:</strong> {{ d.specialization }}</p>
+
+                <p><strong>Department:</strong> {{ d.department }}</p>
+            </div>
+        {% endfor %}
+    </div>
+</div>
+
+{% endblock %}

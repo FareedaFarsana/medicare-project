@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+
+<div class="dept-section">
+    <h2>Hospital Departments</h2>
+    <p>Explore our departments and the services available for patients</p>
+
+    <div class="depart-grid">
+        {% for d in deps %}
+            <div class="dept-card">
+                <h3>{{d.name}}</h3>
+                <p>{{d.description}}</p>
+            </div>
+        {% endfor %}
+    </div>
+</div>
+
+{% endblock %}

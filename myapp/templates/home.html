@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+
+<!-- carousel -->
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+
+    <!-- slide 1 -->
+    <div class="carousel-item active">
+      <img src="{% static 'images/slide1.png' %}" class="d-block w-100" alt="...">
+
+      <div class="carousel-caption custom-caption text-start">
+        <span class="badge bg-success mb-3">Expert Doctors</span>
+        <h1>Experienced Specialists <br> Ready To Help</h1>
+        <p>Connect with skilled professionals across multiple departments and specialties.</p>
+      </div>
+    </div>
+    
+
+    <!-- slide 2 -->
+    <div class="carousel-item">
+      <img src="{% static 'images/slide2.png' %}" class="d-block w-100" alt="...">
+
+     <div class="carousel-caption custom-caption text-start">
+        <span class="badge bg-success mb-3">24/7 Service</span>
+        <h1>Quality Healthcare <br> Anytime</h1>
+        <p>Your health is our priority with round-the-clock support.</p>
+      </div>
+    </div>
+
+    <!-- slide 3 -->
+    <div class="carousel-item">
+      <img src="{% static 'images/slide3.png' %}" class="d-block w-100" alt="...">
+
+      <div class="carousel-caption custom-caption text-start">
+        <span class="badge bg-success mb-3">Modern Facilities</span>
+        <h1>Advanced Medical <br> Infrastructure</h1>
+        <p>Equipped with latest technology for better treatment.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<div class="container mt-4">
+    <div class="welcome-card">
+        <h2>Welcome to MediCare Hospital</h2>
+        <p>
+            We provide quality medical services with advanced technology,
+            compassionate healthcare professionals, and dedicated support
+            for every patient and family.
+        </p>
+    </div>
+</div>
+
+{% endblock %}

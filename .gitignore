@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+
+# Virtual environment
+myenv/
+venv/
+
+# Media uploads
+/media/
+
+# Static collected files
+/staticfiles/
+
+# Environment variables
+.env
